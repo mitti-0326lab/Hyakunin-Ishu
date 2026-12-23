@@ -1,0 +1,6 @@
+{
+  "name": "百人一首読み上げくん",
+  "description": "Hyakunin Isshu YOMIAGEKUN — 競技かるた・練習用の百人一首読み上げアプリ。速度調節、ランダム出題、読み上げ形式、履歴保存・再開に対応。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
