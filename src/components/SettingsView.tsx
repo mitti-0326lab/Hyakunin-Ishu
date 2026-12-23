@@ -27,7 +27,7 @@ interface SettingsViewProps {
 type OpenPopover = null | 'speed' | 'kami' | 'shimo' | 'kimariji';
 
 const MODE_OPTIONS: Array<{ id: ReadingMode; label: string }> = [
-  { id: 'kimariji', label: '決まり字だけ' },
+  { id: 'kimariji', label: '決まり字のみ' },
   { id: 'kami', label: '上の句のみ' },
   { id: 'shimo', label: '下の句のみ' },
   { id: 'all', label: '全部読み上げ' },
